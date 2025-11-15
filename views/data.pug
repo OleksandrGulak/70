@@ -1,0 +1,32 @@
+doctype html
+html
+  head
+    title Користувачі
+    style.
+      body {
+        font-family: Arial, sans-serif;
+        padding: 2rem;
+        background: #f9f9f9;
+      }
+      h1 {
+        margin-bottom: 1rem;
+      }
+      ul {
+        list-style: none;
+        padding: 0;
+      }
+      li {
+        padding: 0.5rem 0;
+        border-bottom: 1px solid #ccc;
+      }
+      .logout {
+        margin-top: 2rem;
+      }
+  body
+    h1 Привіт, #{currentUser.email}
+    h2 Список користувачів:
+    ul
+      each user in users
+        li= user.email
+    .logout
+      a(href="/logout") Вийти
